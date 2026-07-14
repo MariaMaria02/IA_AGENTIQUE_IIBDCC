@@ -1,6 +1,7 @@
 # Systèmes Multi-Agents et Intelligence Artificielle Distribuée
 
-Dépôt complet regroupant l'ensemble des travaux pratiques et laboratoires du module **Systèmes Multi-Agents et Intelligence Artificielle Distribuée** — Préparé par **Aymane MISSAOUI**.
+Dépôt complet regroupant l'ensemble des travaux pratiques et laboratoires du module **Systèmes Multi-Agents et Intelligence Artificielle Distribuée** — 
+Par Maria Habbouba
 
 ## Structure des travaux pratiques
 
